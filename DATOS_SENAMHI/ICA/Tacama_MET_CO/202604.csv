@@ -1,0 +1,13 @@
+﻿Fuente: SENAMHI / DRD * Datos sin control de calidad. * El uso de estos datos será de entera responsabilidad del usuario.,Leyenda: * S/D = Sin Datos. * T = Trazas (Precipitación < 0.1 mm/día).
+Estación : TACAMA
+Departamento :,ICA,Provincia :,ICA,Distrito :,LA TINGUIÑA
+Latitud :,13°59'59.22'',Longitud :,75°43'13.88'',Altitud :,429 msnm.
+Tipo :,CO - Meteorológica,Código :,113058
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2026-04-01,34.2,20.2,66.4,0.0
+2026-04-02,33.6,16.2,66.5,0.0
+2026-04-03,32.5,16,70.7,0.0
+2026-04-04,34.8,17.2,65.0,0.0
+2026-04-05,33.6,18.2,70.0,0.0
+2026-04-06,33.4,17.6,72.1,0.0

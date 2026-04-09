@@ -1,0 +1,7 @@
+﻿Estación : LOS MOLINOS
+Departamento :,ICA,Provincia :,ICA,Distrito :,SAN JOSE DE LOS MOLINOS
+Latitud :,13°55'26.8'',Longitud :,75°40'39.04'',Altitud :,500 msnm.
+Tipo :,PLU - Meteorológica,Código :,113244
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2021-04-01,,,,Fatal error: Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php:2851 Stack trace: #0 /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php(2851): number_format() #1 {main} thrown in /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php on line 2851

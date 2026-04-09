@@ -1,0 +1,26 @@
+﻿Fuente: SENAMHI / DRD * Datos sin control de calidad. * El uso de estos datos será de entera responsabilidad del usuario.,Leyenda: * S/D = Sin Datos. * T = Trazas (Precipitación < 0.1 mm/día).
+Estación : FONAGRO (CHINCHA)
+Departamento :,ICA,Provincia :,CHINCHA,Distrito :,CHINCHA BAJA
+Latitud :,13°27'28.1'',Longitud :,76°8'3.3'',Altitud :,71 msnm.
+Tipo :,MAP - Meteorológica,Código :,100043
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2020-03-01,28.8,22.6,79.1,0.0
+2020-03-02,29.6,23,76.2,0.0
+2020-03-03,29.6,22.8,81.4,0.0
+2020-03-04,27.8,21.2,78.4,0.0
+2020-03-05,28.8,21.6,75.4,0.0
+2020-03-06,28.4,22.4,78.8,0.0
+2020-03-07,27.8,21.6,79.5,0.0
+2020-03-08,27.8,21.8,78.2,0.0
+2020-03-09,29.4,22,77.2,0.0
+2020-03-10,29.2,21.8,86.8,0.0
+2020-03-11,28.8,21,79.2,0.0
+2020-03-12,29.2,21.6,81.5,0.0
+2020-03-13,29.4,21.6,77.6,0.0
+2020-03-14,S/D,22.2,S/D,S/D
+2020-03-15,27.4,21.8,87.9,0.0
+2020-03-16,27.2,22.4,83.0,0.0
+2020-03-17,S/D,21.8,S/D,S/D
+2020-03-31,S/D,S/D,S/D,S/D
+2020-04-01,S/D,S/D,S/D,S/D

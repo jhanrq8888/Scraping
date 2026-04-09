@@ -1,0 +1,14 @@
+﻿Fuente: SENAMHI / DRD * Datos sin control de calidad. * El uso de estos datos será de entera responsabilidad del usuario.,Leyenda: * S/D = Sin Datos. * T = Trazas (Precipitación < 0.1 mm/día).
+Estación : RIO GRANDE
+Departamento :,ICA,Provincia :,PALPA,Distrito :,RIO GRANDE
+Latitud :,14°31'35.31'',Longitud :,75°12'47'',Altitud :,325 msnm.
+Tipo :,CO - Meteorológica,Código :,114006
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2026-04-01,35.4,20.9,77.3,0.0
+2026-04-02,36,18.5,81.1,0.0
+2026-04-03,34.7,18,82.1,0.0
+2026-04-04,35.5,19.7,80.6,0.0
+2026-04-05,34.2,19.7,81.3,0.0
+2026-04-06,34.3,19.7,83.6,0.0
+2026-04-07,33.2,19.5,85.1,0.0

@@ -1,0 +1,15 @@
+﻿Fuente: SENAMHI / DRD * Datos sin control de calidad. * El uso de estos datos será de entera responsabilidad del usuario.,Leyenda: * S/D = Sin Datos. * T = Trazas (Precipitación < 0.1 mm/día).
+Estación : SAN JUAN DE YANAC
+Departamento :,ICA,Provincia :,CHINCHA,Distrito :,SAN JUAN DE YANAC
+Latitud :,13°12'38.09'',Longitud :,75°47'13.09'',Altitud :,2550 msnm.
+Tipo :,CO - Meteorológica,Código :,113081
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2017-06-01,22.5,14.5,71.3,0.0
+2017-06-02,22.5,14.5,68.0,0.0
+2017-06-03,21.5,13.2,80.0,0.0
+2017-06-04,21.5,12,78.8,0.0
+2017-06-05,22.5,10.5,77.4,0.0
+2017-06-06,21.5,12.5,71.4,0.0
+2017-06-07,20.5,10.5,76.4,0.0
+2017-07-01,22.5,14.5,71.3,0.0

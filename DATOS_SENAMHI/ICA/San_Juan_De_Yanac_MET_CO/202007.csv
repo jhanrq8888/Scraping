@@ -1,0 +1,38 @@
+﻿Fuente: SENAMHI / DRD * Datos sin control de calidad. * El uso de estos datos será de entera responsabilidad del usuario.,Leyenda: * S/D = Sin Datos. * T = Trazas (Precipitación < 0.1 mm/día).
+Estación : SAN JUAN DE YANAC
+Departamento :,ICA,Provincia :,CHINCHA,Distrito :,SAN JUAN DE YANAC
+Latitud :,13°12'38.09'',Longitud :,75°47'13.09'',Altitud :,2550 msnm.
+Tipo :,CO - Meteorológica,Código :,113081
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2020-07-01,S/D,S/D,S/D,S/D
+2020-07-02,S/D,S/D,S/D,S/D
+2020-07-03,S/D,S/D,S/D,S/D
+2020-07-04,S/D,S/D,S/D,S/D
+2020-07-05,S/D,S/D,S/D,S/D
+2020-07-06,S/D,S/D,S/D,S/D
+2020-07-07,S/D,S/D,S/D,S/D
+2020-07-08,S/D,S/D,S/D,S/D
+2020-07-09,S/D,S/D,S/D,S/D
+2020-07-10,S/D,S/D,S/D,S/D
+2020-07-11,S/D,S/D,S/D,S/D
+2020-07-12,S/D,S/D,S/D,S/D
+2020-07-13,S/D,S/D,S/D,S/D
+2020-07-14,S/D,S/D,S/D,S/D
+2020-07-15,S/D,S/D,S/D,S/D
+2020-07-16,S/D,S/D,S/D,S/D
+2020-07-17,S/D,S/D,S/D,S/D
+2020-07-18,S/D,S/D,S/D,S/D
+2020-07-19,S/D,S/D,S/D,S/D
+2020-07-20,S/D,S/D,S/D,S/D
+2020-07-21,S/D,S/D,S/D,S/D
+2020-07-22,19.5,S/D,S/D,0.0
+2020-07-23,18,11,94.4,0.0
+2020-07-24,19,10,93.7,0.0
+2020-07-25,20.5,12.5,93.4,0.0
+2020-07-26,20.5,12.5,95.8,0.0
+2020-07-27,20.5,10.5,94.5,0.0
+2020-07-28,19,10,92.6,0.0
+2020-07-29,20.5,10.5,91.5,0.0
+2020-07-30,22.5,13.8,93.6,0.0
+2020-07-31,20.5,12.5,91.1,-999.0

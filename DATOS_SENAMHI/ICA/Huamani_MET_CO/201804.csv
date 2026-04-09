@@ -1,0 +1,37 @@
+﻿Estación : HUAMANI
+Departamento :,ICA,Provincia :,ICA,Distrito :,SAN JOSE DE LOS MOLINOS
+Latitud :,13°50'34.8'',Longitud :,75°36'25.33'',Altitud :,794 msnm.
+Tipo :,CO - Meteorológica,Código :,113010
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2018-04-01,26,16.2,78.8,0.0
+2018-04-02,27,16.4,80.3,0.0
+2018-04-03,28.8,19.2,77.3,0.0
+2018-04-04,28.4,18.8,76.9,0.0
+2018-04-05,29.4,17.2,76.4,0.0
+2018-04-06,30,16.8,70.9,0.0
+2018-04-07,29.8,17,70.2,0.0
+2018-04-08,26.8,17.4,78.5,T
+2018-04-09,25,17.2,84.8,0.6
+2018-04-10,30.4,16.8,71.8,0.0
+2018-04-11,30.6,16,75.8,0.0
+2018-04-12,29.2,16.4,71.5,0.0
+2018-04-13,29.4,16.8,69.0,T
+2018-04-14,29.2,17.6,68.9,0.0
+2018-04-15,31,17.2,68.0,0.0
+2018-04-16,30.8,17,65.9,0.0
+2018-04-17,30.2,16,74.0,0.0
+2018-04-18,29.4,15.2,77.3,0.0
+2018-04-19,30.2,16.2,75.3,0.0
+2018-04-20,30.8,16,69.5,0.0
+2018-04-21,30,15.2,68.6,0.0
+2018-04-22,30.2,16.6,64.6,0.0
+2018-04-23,30.2,16.4,69.3,0.0
+2018-04-24,30,18,70.6,T
+2018-04-25,29.8,18.6,71.5,T
+2018-04-26,29,18.2,70.8,0.0
+2018-04-27,30,17,70.9,0.0
+2018-04-28,27,16.6,76.5,0.0
+2018-04-29,29.2,15.8,72.5,0.0
+2018-04-30,29.4,15.6,73.1,0.0
+2018-05-01,29.6,14.4,75.9,Fatal error: Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /var/www/html/mapas/mapa-estaciones-2/include/funcioneslibre.php:203 Stack trace: #0 /var/www/html/mapas/mapa-estaciones-2/include/funcioneslibre.php(203): number_format() #1 /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php(2663): trazas() #2 {main} thrown in /var/www/html/mapas/mapa-estaciones-2/include/funcioneslibre.php on line 203

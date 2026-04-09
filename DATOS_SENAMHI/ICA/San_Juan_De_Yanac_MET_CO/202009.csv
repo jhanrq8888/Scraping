@@ -1,0 +1,37 @@
+﻿Estación : SAN JUAN DE YANAC
+Departamento :,ICA,Provincia :,CHINCHA,Distrito :,SAN JUAN DE YANAC
+Latitud :,13°12'38.09'',Longitud :,75°47'13.09'',Altitud :,2550 msnm.
+Tipo :,CO - Meteorológica,Código :,113081
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2020-09-01,21,11.5,82.9,0.0
+2020-09-02,21,12.5,82.6,0.0
+2020-09-03,20.5,11.2,83.7,0.0
+2020-09-04,21.5,12,84.0,0.0
+2020-09-05,20.5,11.8,80.9,0.0
+2020-09-06,21,12,82.5,0.0
+2020-09-07,20,12,86.8,0.0
+2020-09-08,20.5,10.8,91.3,0.0
+2020-09-09,19,10.5,89.0,0.0
+2020-09-10,20.5,12,84.1,0.0
+2020-09-11,21,13,84.4,0.0
+2020-09-12,21.5,13.2,82.3,0.0
+2020-09-13,21.8,14,82.7,0.0
+2020-09-14,21,13.2,89.4,0.0
+2020-09-15,21.2,12.5,85.4,0.0
+2020-09-16,21.5,12.5,84.2,0.0
+2020-09-17,21,12.5,88.0,0.0
+2020-09-18,20.5,11,88.6,0.0
+2020-09-19,19.5,10.5,91.8,0.0
+2020-09-20,21,11,80.8,0.0
+2020-09-21,22,14,89.5,0.0
+2020-09-22,21.2,12,84.2,0.0
+2020-09-23,21,11.5,89.1,T
+2020-09-24,22,11.5,88.5,0.0
+2020-09-25,20.8,12.6,89.4,0.0
+2020-09-26,20.5,12.2,90.0,0.0
+2020-09-27,18.5,9.8,88.0,0.0
+2020-09-28,23,11.6,84.8,0.0
+2020-09-29,22,12,87.8,0.0
+2020-09-30,21,12.8,91.7,T
+2020-10-01,19.5,12.5,93.4,Fatal error: Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /var/www/html/mapas/mapa-estaciones-2/include/funcioneslibre.php:203 Stack trace: #0 /var/www/html/mapas/mapa-estaciones-2/include/funcioneslibre.php(203): number_format() #1 /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php(2663): trazas() #2 {main} thrown in /var/www/html/mapas/mapa-estaciones-2/include/funcioneslibre.php on line 203

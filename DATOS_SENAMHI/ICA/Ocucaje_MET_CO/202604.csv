@@ -1,0 +1,14 @@
+﻿Fuente: SENAMHI / DRD * Datos sin control de calidad. * El uso de estos datos será de entera responsabilidad del usuario.,Leyenda: * S/D = Sin Datos. * T = Trazas (Precipitación < 0.1 mm/día).
+Estación : OCUCAJE
+Departamento :,ICA,Provincia :,ICA,Distrito :,OCUCAJE
+Latitud :,14°22'42.38'',Longitud :,75°40'55.5'',Altitud :,311 msnm.
+Tipo :,CO - Meteorológica,Código :,114020
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2026-04-01,S/D,18.8,71.0,0.0
+2026-04-02,S/D,16,70.6,0.0
+2026-04-03,S/D,17,70.9,0.0
+2026-04-04,S/D,17.8,67.8,0.0
+2026-04-05,S/D,18.8,71.5,0.0
+2026-04-06,S/D,16,70.3,0.0
+2026-04-07,S/D,15,64.9,0.0

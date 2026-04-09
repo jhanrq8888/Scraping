@@ -1,0 +1,15 @@
+﻿Estación : LETRAYOC
+Departamento :,ICA,Provincia :,PISCO,Distrito :,HUANCANO
+Latitud :,13°39'27.82'',Longitud :,75°44'41.87'',Altitud :,682 msnm.
+Tipo :,PLU - Meteorológica,Código :,113153
+AÑO / MES / DÍA,TEMPERATURA (°C),HUMEDAD RELATIVA (%),PRECIPITACIÓN (mm/día)
+MAX,MIN,TOTAL
+2021-02-01,,,,0.0
+2021-02-02,,,,0.0
+2021-02-03,,,,0.0
+2021-02-04,,,,0.0
+2021-02-05,,,,0.0
+2021-02-06,,,,0.0
+2021-02-07,,,,0.0
+2021-02-08,,,,0.0
+2021-02-09,,,,Fatal error: Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php:2851 Stack trace: #0 /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php(2851): number_format() #1 {main} thrown in /var/www/html/mapas/mapa-estaciones-2/__dt_est_tp_0s3n@mH1.php on line 2851
